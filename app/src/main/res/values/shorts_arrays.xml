@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="shorts_source_entries">
+        <item>@string/shorts_source_both</item>
+        <item>@string/shorts_source_subscriptions</item>
+        <item>@string/shorts_source_discover</item>
+    </string-array>
+    <string-array name="shorts_source_values" translatable="false">
+        <item>both</item>
+        <item>subscriptions</item>
+        <item>discover</item>
+    </string-array>
+
+    <string-array name="shorts_end_action_entries">
+        <item>@string/shorts_end_loop</item>
+        <item>@string/shorts_end_next</item>
+    </string-array>
+    <string-array name="shorts_end_action_values" translatable="false">
+        <item>loop</item>
+        <item>next</item>
+    </string-array>
+
+    <string-array name="shorts_max_quality_entries" translatable="false">
+        <item>360p</item>
+        <item>480p</item>
+        <item>720p</item>
+        <item>1080p</item>
+    </string-array>
+    <string-array name="shorts_max_quality_values" translatable="false">
+        <item>360</item>
+        <item>480</item>
+        <item>720</item>
+        <item>1080</item>
+    </string-array>
+
+    <string-array name="shorts_prefetch_count_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>5</item>
+    </string-array>
+</resources>

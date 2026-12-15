@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/yt_shorts">
+
+        <ListPreference
+            android:defaultValue="both"
+            android:entries="@array/shorts_source_entries"
+            android:entryValues="@array/shorts_source_values"
+            android:icon="@drawable/ic_subscriptions"
+            app:key="shorts_source"
+            app:title="@string/shorts_source"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:defaultValue="loop"
+            android:entries="@array/shorts_end_action_entries"
+            android:entryValues="@array/shorts_end_action_values"
+            android:icon="@drawable/ic_play_circle"
+            app:key="shorts_end_action"
+            app:title="@string/shorts_end_action"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:icon="@drawable/ic_volume_off"
+            app:key="shorts_start_muted"
+            app:title="@string/shorts_start_muted" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:icon="@drawable/ic_fullscreen"
+            android:title="@string/auto_fullscreen_shorts"
+            app:key="auto_fullscreen_shorts" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/performance">
+
+        <ListPreference
+            android:defaultValue="720"
+            android:entries="@array/shorts_max_quality_entries"
+            android:entryValues="@array/shorts_max_quality_values"
+            android:icon="@drawable/ic_data_saver"
+            app:key="shorts_max_quality"
+            app:title="@string/shorts_max_quality"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:icon="@drawable/ic_time"
+            android:summary="@string/shorts_preload_next_summary"
+            app:key="shorts_preload_next"
+            app:title="@string/shorts_preload_next" />
+
+        <ListPreference
+            android:defaultValue="2"
+            android:entries="@array/shorts_prefetch_count_values"
+            android:entryValues="@array/shorts_prefetch_count_values"
+            android:icon="@drawable/ic_suggestions"
+            android:summary="@string/shorts_prefetch_count_summary"
+            app:key="shorts_prefetch_count"
+            app:title="@string/shorts_prefetch_count" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
