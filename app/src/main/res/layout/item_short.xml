@@ -122,7 +122,7 @@
                 android:layout_width="32dp"
                 android:layout_height="32dp"
                 android:contentDescription="@null"
-                app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Material3.Corner.Full" />
+                app:shapeAppearanceOverlay="@style/ShortsCircleImage" />
 
             <TextView
                 android:id="@+id/channel_name"
